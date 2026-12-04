@@ -4,7 +4,7 @@
 
 <p align="center"> <br/> <br/><sup>
 [新♭ᵒᵒᵏ]
- <img width="32" height="24"src="https://i.postimg.cc/FKyrdHZt/Tumblr-l-218312073487240.gif" alt="82" />(https://friendlyspider.atabook.org/)  ་ ˳ㅤ  
+ <img width="32" height="24"src="https://i.postimg.cc/FKyrdHZt/Tumblr-l-218312073487240.gif" alt="82" />   
  
  
 <div align="center">
