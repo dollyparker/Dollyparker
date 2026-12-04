@@ -4,7 +4,7 @@
 
 $\color{#FFA4CE}{\textsf{︵︵︵ ๑ ♡ ๑ ︵︵︵}}$
 
-$$\color{#FFC8E1}{ડ𝗍rᥲᥕ⍴ᥲgᥱ}$$ [<img src="https://i.postimg.cc/FKyrdHZt/Tumblr-l-218312073487240.gif" width="20">](https://mimipaws.straw.page) $$\color{#F7E6F1}{ ◞ ˳ }$$  ಇㅤ   ㅤ   ㅤ  $$\color{#FFC8E1}{新♭ᵒᵒᵏ}$$ [<img src="(https://i.postimg.cc/vBQs1RXv/Tumblr-l-218390826191846.gif)" width="20">](https://friendlyspider.atabook.org/)
+$$\color{#FFC8E1}{ડ𝗍rᥲᥕ⍴ᥲgᥱ}$$ [<img src="https://i.postimg.cc/FKyrdHZt/Tumblr-l-218312073487240.gif" width="20">](https://mimipaws.straw.page) $$\color{#F7E6F1}{ ◞ ˳ }$$  ಇㅤ   ㅤ   ㅤ  $$\color{#FFC8E1}{新♭ᵒᵒᵏ}$$ [<img src="https://i.postimg.cc/vBQs1RXv/Tumblr-l-218390826191846.gif" width="20">] (https://friendlyspider.atabook.org/)
 <div align="center">
 <img src="https://i.postimg.cc/8z3b9yRY/b563c534-362c-4b06-b248-bf19f5e74f13.gif" width="90">ᵒ ॱִ⑅
 
