@@ -5,8 +5,11 @@
 <p align="center"> <br/> <br/><sup>
 
   
- $\color{#d0a7b8}{\text{꒰ ͜ㅤ゛ }}$ k᥆𝓪  $\color{#d0a7b8}{\text{ ᵒʳ }}$ ℳⲓᵐⁱ $\color{#edbed1}{\text{ ۫ ࣪ ˖  ͡꒱ }}$ 
+ $$\color{#d0a7b8}{𝜗𝜚˚.}$$   ⸝⸝ 
+[新♭ᵒᵒᵏ](https://friendlyspider.atabook.org/)
+ ㅤ  ⑅᜔ ㅤ◞ ㅤׂ　  ۪　 ㅤ 
 
+ 
 <div align="center">
 <img src="https://i.postimg.cc/8z3b9yRY/b563c534-362c-4b06-b248-bf19f5e74f13.gif" width="90">ᵒ ॱִ⑅
 
