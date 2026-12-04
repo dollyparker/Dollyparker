@@ -2,6 +2,8 @@
 
 <img width="800" height="640" alt="image (75)" src="https://i.postimg.cc/9Xwtq394/3-sin-titulo-(4).png" />
 
+$\color{#FFF6E5}{\textsf{︵︵︵ ๑ ♡ ๑ ︵︵︵}}$
+
 $$\color{#F7E6F1}{𝑺ᵗʳᵃʷᵖᵃᵍᵉ}$$ [<img src="https://i.postimg.cc/FKyrdHZt/Tumblr-l-218312073487240.gif" width="20">](https://mimipaws.straw.page) $$\color{#F7E6F1}{ ◞ ˳ }$$  ಇㅤ   ㅤ  
  
 <div align="center">
