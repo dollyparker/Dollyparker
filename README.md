@@ -4,7 +4,7 @@
 
 <p align="center"> <br/> <br/><sup>
 
-  
+ <img src="https://i.postimg.cc/Dz7ymLJy/Tumblr-l-504819696582012.gif" alt="82">  ་ ˳ㅤ  
  $$\color{#d0a7b8}{𝜗𝜚˚.}$$   ⸝⸝ 
 [新♭ᵒᵒᵏ](https://friendlyspider.atabook.org/)
  ㅤ  ⑅᜔ ㅤ◞ ㅤׂ　  ۪　 ㅤ 
