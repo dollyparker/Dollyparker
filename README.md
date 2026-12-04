@@ -2,6 +2,7 @@
 
 <img width="800" height="640" alt="image (75)" src="https://i.postimg.cc/9Xwtq394/3-sin-titulo-(4).png" />
 
+
 $\color{#FFA4CE}{\textsf{︵︵︵ ๑ ♡ ๑ ︵︵︵}}$
 
 $$\color{#FFCFE4}{ડ𝗍rᥲᥕ⍴ᥲgᥱ}$$ [<img src="https://i.postimg.cc/FKyrdHZt/Tumblr-l-218312073487240.gif" width="20">](https://mimipaws.straw.page) $$\color{#F7E6F1}{ ◞ ˳ }$$     ㅤ🐑ㅤ   ㅤ $$\color{#FFCFE4}{新♭ᵒᵒᵏ}$$ [<img src="https://i.postimg.cc/vBQs1RXv/Tumblr-l-218390826191846.gif" width="20">](https://friendlyspider.atabook.org/) 
