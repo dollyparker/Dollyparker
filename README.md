@@ -1,16 +1,18 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**dollyparker/Dollyparker** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img width="800" height="640" alt="image (75)" src="https://i.postimg.cc/9Xwtq394/3-sin-titulo-(4).png" />
 
-Here are some ideas to get you started:
+<p align="center"> <br/> <br/><sup>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+  
+ $\color{#d0a7b8}{\text{꒰ ͜ㅤ゛ }}$ k᥆𝓪  $\color{#d0a7b8}{\text{ ᵒʳ }}$ ℳⲓᵐⁱ $\color{#edbed1}{\text{ ۫ ࣪ ˖  ͡꒱ }}$ 
+
+<div align="center">
+<img src="https://i.postimg.cc/8z3b9yRY/b563c534-362c-4b06-b248-bf19f5e74f13.gif" width="90">ᵒ ॱִ⑅
+
+
+<p align="center">
+  <a href="https://github.com/kittinan/spotify-github-profile">
+    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31xzfdbkam5guy2qqnkwg6njrnse&cover_image=true&theme=natemoo-re&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color_cover=false&bar_color=ffc7e0">
+  </a>
+</p>
