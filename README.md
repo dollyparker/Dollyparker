@@ -9,7 +9,7 @@ $$\color{#FFCFE4}{ડ𝗍rᥲᥕ⍴ᥲgᥱ}$$ [<img src="https://i.postimg.cc/FK
 
 <div align="center">
   
-<img src="https://i.postimg.cc/8z3b9yRY/b563c534-362c-4b06-b248-bf19f5e74f13.gif" width="90">$$\color{#F7E6F1}{ᵒ ॱִ⑅ }
+<img src="https://i.postimg.cc/8z3b9yRY/b563c534-362c-4b06-b248-bf19f5e74f13.gif" width="90"> $$\color{#F7E6F1}{ᵒ ॱִ⑅ }$$
  <img src="https://i.postimg.cc/K8wrfLWh/3800cbe8-6d2e-44fd-bc78-8b3dc287cbcb.gif" width="90"> ᐢ ॱִ⑅
  <img src="https://i.postimg.cc/CxvWJvCy/ec76c8a9-4ed8-429c-8fd1-c8f5544151b0.gif" width="90">
 
