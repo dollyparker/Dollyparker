@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="800" height="640" alt="image (75)" src="https://i.postimg.cc/9Xwtq394/3-sin-titulo-(4).png" />
+<img width="900" height="740" alt="image (75)" src="https://i.postimg.cc/9Xwtq394/3-sin-titulo-(4).png" />
 
 
 $\color{#FFA4CE}{\textsf{︵︵︵ ๑ ♡ ๑ ︵︵︵}}$
